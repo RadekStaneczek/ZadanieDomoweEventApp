@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/eventbox"
+    android:padding="20dp"
+    android:layout_margin="10dp">
+        <TextView
+            android:id="@+id/tytul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tytuł"
+            android:textColor="#1E152A"
+            android:textSize="48sp" />
+
+        <TextView
+            android:id="@+id/dataOpis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tytul"
+            android:text="Data,krótki opis"
+            android:textColor="#1E152A" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_below="@+id/dataOpis"
+            android:scaleType="centerCrop"
+           />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/imageView"
+            app:backgroundTint="#42f598"
+            android:text="More"
+            android:textColor="#1E152A" />
+</RelativeLayout>

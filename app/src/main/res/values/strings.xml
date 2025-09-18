@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">EventApp</string>
+    <string name="button">Details</string>
+    <string name="returnButton">Return</string>
+    <string-array name="event_titles">
+        <item>Music Concert</item>
+        <item>New Year Party</item>
+        <item>Chess Tournament</item>
+    </string-array>
+
+    <string-array name="event_dates">
+        <item>12 December 2025</item>
+        <item>31 December 2025</item>
+        <item>15 January 2026</item>
+    </string-array>
+
+    <string-array name="event_short_descs">
+        <item>An unforgettable evening full of music and fun.</item>
+        <item>Big New Year celebration with live DJ.</item>
+        <item>Competition of the best players in the country.</item>
+    </string-array>
+
+    <string-array name="event_long_descs">
+        <item>Top artists performing live with special effects and surprises.</item>
+        <item>Party with fireworks, live music, and entertainment for all ages.</item>
+        <item>National chess tournament including eliminations and finals for top players.</item>
+    </string-array>
+
+    <string-array name="event_locations">
+        <item>National Stadium, Warsaw</item>
+        <item>Expo Hall, Krakow</item>
+        <item>Chess Center, Wroclaw</item>
+    </string-array>
+    <array name="event_images">
+        <item>@drawable/barcelona</item>
+        <item>@drawable/barcelona</item>
+        <item>@drawable/barcelona</item>
+    </array>
+</resources>

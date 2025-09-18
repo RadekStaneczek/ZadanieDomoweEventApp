@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EventApp</string>
+    <string name="button">Szczegóły</string>
+    <string name="returnButton">Wróć</string>
+    <string-array name="event_titles">
+        <item>Koncert Muzyczny</item>
+        <item>Noworoczna Impreza</item>
+        <item>Turniej Szachowy</item>
+    </string-array>
+
+    <string-array name="event_dates">
+        <item>12 grudnia 2025</item>
+        <item>31 grudnia 2025</item>
+        <item>15 stycznia 2026</item>
+    </string-array>
+
+    <string-array name="event_short_descs">
+        <item>Niezapomniany wieczór pełen muzyki i zabawy.</item>
+        <item>Wielka zabawa sylwestrowa z DJ-em.</item>
+        <item>Rywalizacja najlepszych graczy w kraju.</item>
+    </string-array>
+
+    <string-array name="event_long_descs">
+        <item>Na koncercie wystąpią najlepsi artyści, a wydarzenie urozmaicą efekty specjalne.</item>
+        <item>Impreza sylwestrowa z pokazem fajerwerków i muzyką na żywo.</item>
+        <item>Turniej szachowy dla graczy z całego kraju, eliminacje i finał.</item>
+    </string-array>
+
+    <string-array name="event_locations">
+        <item>Stadion Narodowy, Warszawa</item>
+        <item>Hala Expo, Kraków</item>
+        <item>Centrum Szachowe, Wrocław</item>
+    </string-array>
+    <array name="event_images">
+        <item>@drawable/barcelona</item>
+        <item>@drawable/barcelona</item>
+        <item>@drawable/barcelona</item>
+    </array>
+</resources>
